@@ -1,0 +1,3315 @@
+[
+    {
+        "index": 0,
+        "name": "Layer 1",
+        "folder_path": "",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 1,
+        "name": "Full Art Frame",
+        "folder_path": "",
+        "type": "shape",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 248,
+            "top": 254,
+            "right": 3015,
+            "bottom": 4017,
+            "width": 2767,
+            "height": 3763
+        },
+        "image_path": "layer_1_Full_Art_Frame.png"
+    },
+    {
+        "index": 2,
+        "name": "Art Frame",
+        "folder_path": "",
+        "type": "shape",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 356,
+            "top": 607,
+            "right": 2908,
+            "bottom": 2463,
+            "width": 2552,
+            "height": 1856
+        },
+        "image_path": "layer_2_Art_Frame.png"
+    },
+    {
+        "index": 3,
+        "name": "Background",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 4,
+        "name": "Vehicle",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_4_Background_Vehicle.png"
+    },
+    {
+        "index": 5,
+        "name": "Gold",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_5_Background_Gold.png"
+    },
+    {
+        "index": 6,
+        "name": "Land",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_6_Background_Land.png"
+    },
+    {
+        "index": 7,
+        "name": "Colorless",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 349,
+            "top": 601,
+            "right": 2915,
+            "bottom": 2470,
+            "width": 2566,
+            "height": 1869
+        },
+        "image_path": "layer_7_Background_Colorless.png"
+    },
+    {
+        "index": 8,
+        "name": "Artifact",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_8_Background_Artifact.png"
+    },
+    {
+        "index": 9,
+        "name": "G",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_9_Background_G.png"
+    },
+    {
+        "index": 10,
+        "name": "R",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_10_Background_R.png"
+    },
+    {
+        "index": 11,
+        "name": "B",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 251,
+            "top": 257,
+            "right": 3013,
+            "bottom": 4014,
+            "width": 2762,
+            "height": 3757
+        },
+        "image_path": "layer_11_Background_B.png"
+    },
+    {
+        "index": 12,
+        "name": "U",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_12_Background_U.png"
+    },
+    {
+        "index": 13,
+        "name": "W",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_13_Background_W.png"
+    },
+    {
+        "index": 14,
+        "name": "RW",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_14_Background_RW.png"
+    },
+    {
+        "index": 15,
+        "name": "UR",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_15_Background_UR.png"
+    },
+    {
+        "index": 16,
+        "name": "GU",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_16_Background_GU.png"
+    },
+    {
+        "index": 17,
+        "name": "BG",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_17_Background_BG.png"
+    },
+    {
+        "index": 18,
+        "name": "WB",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_18_Background_WB.png"
+    },
+    {
+        "index": 19,
+        "name": "GW",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_19_Background_GW.png"
+    },
+    {
+        "index": 20,
+        "name": "RG",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_20_Background_RG.png"
+    },
+    {
+        "index": 21,
+        "name": "BR",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_21_Background_BR.png"
+    },
+    {
+        "index": 22,
+        "name": "UB",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_22_Background_UB.png"
+    },
+    {
+        "index": 23,
+        "name": "WU",
+        "folder_path": "Background",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_23_Background_WU.png"
+    },
+    {
+        "index": 24,
+        "name": "Companion",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 25,
+        "name": "RW",
+        "folder_path": "Companion",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 623,
+            "top": 243,
+            "right": 2642,
+            "bottom": 346,
+            "width": 2019,
+            "height": 103
+        },
+        "image_path": "layer_25_Companion_RW.png"
+    },
+    {
+        "index": 26,
+        "name": "UR",
+        "folder_path": "Companion",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 623,
+            "top": 243,
+            "right": 2642,
+            "bottom": 346,
+            "width": 2019,
+            "height": 103
+        },
+        "image_path": "layer_26_Companion_UR.png"
+    },
+    {
+        "index": 27,
+        "name": "GU",
+        "folder_path": "Companion",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 623,
+            "top": 243,
+            "right": 2642,
+            "bottom": 346,
+            "width": 2019,
+            "height": 103
+        },
+        "image_path": "layer_27_Companion_GU.png"
+    },
+    {
+        "index": 28,
+        "name": "BG",
+        "folder_path": "Companion",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 623,
+            "top": 243,
+            "right": 2642,
+            "bottom": 346,
+            "width": 2019,
+            "height": 103
+        },
+        "image_path": "layer_28_Companion_BG.png"
+    },
+    {
+        "index": 29,
+        "name": "WB",
+        "folder_path": "Companion",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 623,
+            "top": 243,
+            "right": 2642,
+            "bottom": 346,
+            "width": 2019,
+            "height": 103
+        },
+        "image_path": "layer_29_Companion_WB.png"
+    },
+    {
+        "index": 30,
+        "name": "GW",
+        "folder_path": "Companion",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 623,
+            "top": 243,
+            "right": 2642,
+            "bottom": 346,
+            "width": 2019,
+            "height": 103
+        },
+        "image_path": "layer_30_Companion_GW.png"
+    },
+    {
+        "index": 31,
+        "name": "RG",
+        "folder_path": "Companion",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 623,
+            "top": 243,
+            "right": 2642,
+            "bottom": 346,
+            "width": 2019,
+            "height": 103
+        },
+        "image_path": "layer_31_Companion_RG.png"
+    },
+    {
+        "index": 32,
+        "name": "BR",
+        "folder_path": "Companion",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 623,
+            "top": 243,
+            "right": 2642,
+            "bottom": 346,
+            "width": 2019,
+            "height": 103
+        },
+        "image_path": "layer_32_Companion_BR.png"
+    },
+    {
+        "index": 33,
+        "name": "UB",
+        "folder_path": "Companion",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 623,
+            "top": 243,
+            "right": 2642,
+            "bottom": 346,
+            "width": 2019,
+            "height": 103
+        },
+        "image_path": "layer_33_Companion_UB.png"
+    },
+    {
+        "index": 34,
+        "name": "WU",
+        "folder_path": "Companion",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 623,
+            "top": 243,
+            "right": 2642,
+            "bottom": 346,
+            "width": 2019,
+            "height": 103
+        },
+        "image_path": "layer_34_Companion_WU.png"
+    },
+    {
+        "index": 35,
+        "name": "Nyx",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 36,
+        "name": "Vehicle",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 258,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3755
+        },
+        "image_path": "layer_36_Nyx_Vehicle.png"
+    },
+    {
+        "index": 37,
+        "name": "Gold",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 205,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3808
+        },
+        "image_path": "layer_37_Nyx_Gold.png"
+    },
+    {
+        "index": 38,
+        "name": "Land",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_38_Nyx_Land.png"
+    },
+    {
+        "index": 39,
+        "name": "Colorless",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 205,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3808
+        },
+        "image_path": "layer_39_Nyx_Colorless.png"
+    },
+    {
+        "index": 40,
+        "name": "Artifact",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 205,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3808
+        },
+        "image_path": "layer_40_Nyx_Artifact.png"
+    },
+    {
+        "index": 41,
+        "name": "G",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 205,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3808
+        },
+        "image_path": "layer_41_Nyx_G.png"
+    },
+    {
+        "index": 42,
+        "name": "R",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 205,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3808
+        },
+        "image_path": "layer_42_Nyx_R.png"
+    },
+    {
+        "index": 43,
+        "name": "B",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 205,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3808
+        },
+        "image_path": "layer_43_Nyx_B.png"
+    },
+    {
+        "index": 44,
+        "name": "U",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 205,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3808
+        },
+        "image_path": "layer_44_Nyx_U.png"
+    },
+    {
+        "index": 45,
+        "name": "W",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 252,
+            "top": 205,
+            "right": 3012,
+            "bottom": 4013,
+            "width": 2760,
+            "height": 3808
+        },
+        "image_path": "layer_45_Nyx_W.png"
+    },
+    {
+        "index": 46,
+        "name": "RG",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_46_Nyx_RG.png"
+    },
+    {
+        "index": 47,
+        "name": "BG",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_47_Nyx_BG.png"
+    },
+    {
+        "index": 48,
+        "name": "BR",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_48_Nyx_BR.png"
+    },
+    {
+        "index": 49,
+        "name": "GU",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_49_Nyx_GU.png"
+    },
+    {
+        "index": 50,
+        "name": "UR",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_50_Nyx_UR.png"
+    },
+    {
+        "index": 51,
+        "name": "UB",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_51_Nyx_UB.png"
+    },
+    {
+        "index": 52,
+        "name": "GW",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_52_Nyx_GW.png"
+    },
+    {
+        "index": 53,
+        "name": "RW",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_53_Nyx_RW.png"
+    },
+    {
+        "index": 54,
+        "name": "WB",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_54_Nyx_WB.png"
+    },
+    {
+        "index": 55,
+        "name": "WU",
+        "folder_path": "Nyx",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 1,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 4455
+        },
+        "image_path": "layer_55_Nyx_WU.png"
+    },
+    {
+        "index": 56,
+        "name": "Shadows",
+        "folder_path": "",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 264,
+            "top": 296,
+            "right": 2998,
+            "bottom": 4036,
+            "width": 2734,
+            "height": 3740
+        },
+        "image_path": "layer_56_Shadows.png"
+    },
+    {
+        "index": 57,
+        "name": "Hollow Crown Shadow",
+        "folder_path": "",
+        "type": "shape",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 3264,
+            "bottom": 4440,
+            "width": 3264,
+            "height": 4440
+        },
+        "image_path": "layer_57_Hollow_Crown_Shadow.png"
+    },
+    {
+        "index": 58,
+        "name": "Land Pinlines & Textbox",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 59,
+        "name": "Gold",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_59_Land_Pinlines__Textbox_Gold.png"
+    },
+    {
+        "index": 60,
+        "name": "Land",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_60_Land_Pinlines__Textbox_Land.png"
+    },
+    {
+        "index": 61,
+        "name": "G",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_61_Land_Pinlines__Textbox_G.png"
+    },
+    {
+        "index": 62,
+        "name": "R",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_62_Land_Pinlines__Textbox_R.png"
+    },
+    {
+        "index": 63,
+        "name": "B",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_63_Land_Pinlines__Textbox_B.png"
+    },
+    {
+        "index": 64,
+        "name": "U",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_64_Land_Pinlines__Textbox_U.png"
+    },
+    {
+        "index": 65,
+        "name": "W",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_65_Land_Pinlines__Textbox_W.png"
+    },
+    {
+        "index": 66,
+        "name": "RW",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_66_Land_Pinlines__Textbox_RW.png"
+    },
+    {
+        "index": 67,
+        "name": "UR",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_67_Land_Pinlines__Textbox_UR.png"
+    },
+    {
+        "index": 68,
+        "name": "GU",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_68_Land_Pinlines__Textbox_GU.png"
+    },
+    {
+        "index": 69,
+        "name": "BG",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_69_Land_Pinlines__Textbox_BG.png"
+    },
+    {
+        "index": 70,
+        "name": "WB",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_70_Land_Pinlines__Textbox_WB.png"
+    },
+    {
+        "index": 71,
+        "name": "GW",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_71_Land_Pinlines__Textbox_GW.png"
+    },
+    {
+        "index": 72,
+        "name": "RG",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_72_Land_Pinlines__Textbox_RG.png"
+    },
+    {
+        "index": 73,
+        "name": "BR",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_73_Land_Pinlines__Textbox_BR.png"
+    },
+    {
+        "index": 74,
+        "name": "UB",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_74_Land_Pinlines__Textbox_UB.png"
+    },
+    {
+        "index": 75,
+        "name": "WU",
+        "folder_path": "Land Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_75_Land_Pinlines__Textbox_WU.png"
+    },
+    {
+        "index": 76,
+        "name": "Pinlines & Textbox",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 77,
+        "name": "Gold",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_77_Pinlines__Textbox_Gold.png"
+    },
+    {
+        "index": 78,
+        "name": "Colorless",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_78_Pinlines__Textbox_Colorless.png"
+    },
+    {
+        "index": 79,
+        "name": "Artifact",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_79_Pinlines__Textbox_Artifact.png"
+    },
+    {
+        "index": 80,
+        "name": "G",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_80_Pinlines__Textbox_G.png"
+    },
+    {
+        "index": 81,
+        "name": "R",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_81_Pinlines__Textbox_R.png"
+    },
+    {
+        "index": 82,
+        "name": "B",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_82_Pinlines__Textbox_B.png"
+    },
+    {
+        "index": 83,
+        "name": "U",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_83_Pinlines__Textbox_U.png"
+    },
+    {
+        "index": 84,
+        "name": "W",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_84_Pinlines__Textbox_W.png"
+    },
+    {
+        "index": 85,
+        "name": "RW",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_85_Pinlines__Textbox_RW.png"
+    },
+    {
+        "index": 86,
+        "name": "UR",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_86_Pinlines__Textbox_UR.png"
+    },
+    {
+        "index": 87,
+        "name": "GU",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_87_Pinlines__Textbox_GU.png"
+    },
+    {
+        "index": 88,
+        "name": "BG",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_88_Pinlines__Textbox_BG.png"
+    },
+    {
+        "index": 89,
+        "name": "WB",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_89_Pinlines__Textbox_WB.png"
+    },
+    {
+        "index": 90,
+        "name": "GW",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_90_Pinlines__Textbox_GW.png"
+    },
+    {
+        "index": 91,
+        "name": "RG",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_91_Pinlines__Textbox_RG.png"
+    },
+    {
+        "index": 92,
+        "name": "BR",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_92_Pinlines__Textbox_BR.png"
+    },
+    {
+        "index": 93,
+        "name": "UB",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_93_Pinlines__Textbox_UB.png"
+    },
+    {
+        "index": 94,
+        "name": "WU",
+        "folder_path": "Pinlines & Textbox",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 285,
+            "top": 317,
+            "right": 2977,
+            "bottom": 4013,
+            "width": 2692,
+            "height": 3696
+        },
+        "image_path": "layer_94_Pinlines__Textbox_WU.png"
+    },
+    {
+        "index": 95,
+        "name": "Legendary Crown",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 96,
+        "name": "Gold",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_96_Legendary_Crown_Gold.png"
+    },
+    {
+        "index": 97,
+        "name": "Land",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_97_Legendary_Crown_Land.png"
+    },
+    {
+        "index": 98,
+        "name": "Colorless",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_98_Legendary_Crown_Colorless.png"
+    },
+    {
+        "index": 99,
+        "name": "Artifact",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_99_Legendary_Crown_Artifact.png"
+    },
+    {
+        "index": 100,
+        "name": "G",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_100_Legendary_Crown_G.png"
+    },
+    {
+        "index": 101,
+        "name": "R",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_101_Legendary_Crown_R.png"
+    },
+    {
+        "index": 102,
+        "name": "B",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_102_Legendary_Crown_B.png"
+    },
+    {
+        "index": 103,
+        "name": "U",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_103_Legendary_Crown_U.png"
+    },
+    {
+        "index": 104,
+        "name": "W",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_104_Legendary_Crown_W.png"
+    },
+    {
+        "index": 105,
+        "name": "RW",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_105_Legendary_Crown_RW.png"
+    },
+    {
+        "index": 106,
+        "name": "UR",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_106_Legendary_Crown_UR.png"
+    },
+    {
+        "index": 107,
+        "name": "GU",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_107_Legendary_Crown_GU.png"
+    },
+    {
+        "index": 108,
+        "name": "BG",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_108_Legendary_Crown_BG.png"
+    },
+    {
+        "index": 109,
+        "name": "WB",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_109_Legendary_Crown_WB.png"
+    },
+    {
+        "index": 110,
+        "name": "GW",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_110_Legendary_Crown_GW.png"
+    },
+    {
+        "index": 111,
+        "name": "RG",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_111_Legendary_Crown_RG.png"
+    },
+    {
+        "index": 112,
+        "name": "BR",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_112_Legendary_Crown_BR.png"
+    },
+    {
+        "index": 113,
+        "name": "UB",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_113_Legendary_Crown_UB.png"
+    },
+    {
+        "index": 114,
+        "name": "WU",
+        "folder_path": "Legendary Crown",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 192,
+            "top": 219,
+            "right": 3054,
+            "bottom": 869,
+            "width": 2862,
+            "height": 650
+        },
+        "image_path": "layer_114_Legendary_Crown_WU.png"
+    },
+    {
+        "index": 115,
+        "name": "Overlay",
+        "folder_path": "",
+        "type": "group",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 116,
+        "name": "Textbox",
+        "folder_path": "Overlay",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 349,
+            "top": 2752,
+            "right": 2915,
+            "bottom": 3993,
+            "width": 2566,
+            "height": 1241
+        },
+        "image_path": "layer_116_Overlay_Textbox.png"
+    },
+    {
+        "index": 117,
+        "name": "Typeline",
+        "folder_path": "Overlay",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 306,
+            "top": 2489,
+            "right": 2956,
+            "bottom": 2733,
+            "width": 2650,
+            "height": 244
+        },
+        "image_path": "layer_117_Overlay_Typeline.png"
+    },
+    {
+        "index": 118,
+        "name": "Name",
+        "folder_path": "Overlay",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 305,
+            "top": 340,
+            "right": 2948,
+            "bottom": 579,
+            "width": 2643,
+            "height": 239
+        },
+        "image_path": "layer_118_Overlay_Name.png"
+    },
+    {
+        "index": 119,
+        "name": "Border",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": -1,
+            "top": 0,
+            "right": 3265,
+            "bottom": 4456,
+            "width": 3266,
+            "height": 4456
+        }
+    },
+    {
+        "index": 120,
+        "name": "Legendary Border",
+        "folder_path": "Border",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": -1,
+            "top": 0,
+            "right": 3265,
+            "bottom": 3781,
+            "width": 3266,
+            "height": 3781
+        },
+        "image_path": "layer_120_Border_Legendary_Border.png"
+    },
+    {
+        "index": 121,
+        "name": "Normal Border",
+        "folder_path": "Border",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": -1,
+            "top": 0,
+            "right": 3265,
+            "bottom": 3781,
+            "width": 3266,
+            "height": 3781
+        },
+        "image_path": "layer_121_Border_Normal_Border.png"
+    },
+    {
+        "index": 122,
+        "name": "Full Art Border (leave on)",
+        "folder_path": "Border",
+        "type": "pixel",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 2706,
+            "right": 3264,
+            "bottom": 4456,
+            "width": 3264,
+            "height": 1750
+        },
+        "image_path": "layer_122_Border_Full_Art_Border_leave_on.png"
+    },
+    {
+        "index": 123,
+        "name": "Name & Title Boxes",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 124,
+        "name": "Gold",
+        "folder_path": "Name & Title Boxes",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 306,
+            "top": 338,
+            "right": 2956,
+            "bottom": 2733,
+            "width": 2650,
+            "height": 2395
+        },
+        "image_path": "layer_124_Name__Title_Boxes_Gold.png"
+    },
+    {
+        "index": 125,
+        "name": "Land",
+        "folder_path": "Name & Title Boxes",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 306,
+            "top": 338,
+            "right": 2956,
+            "bottom": 2733,
+            "width": 2650,
+            "height": 2395
+        },
+        "image_path": "layer_125_Name__Title_Boxes_Land.png"
+    },
+    {
+        "index": 126,
+        "name": "Colorless",
+        "folder_path": "Name & Title Boxes",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 306,
+            "top": 338,
+            "right": 2956,
+            "bottom": 2733,
+            "width": 2650,
+            "height": 2395
+        },
+        "image_path": "layer_126_Name__Title_Boxes_Colorless.png"
+    },
+    {
+        "index": 127,
+        "name": "Artifact",
+        "folder_path": "Name & Title Boxes",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 306,
+            "top": 338,
+            "right": 2956,
+            "bottom": 2733,
+            "width": 2650,
+            "height": 2395
+        },
+        "image_path": "layer_127_Name__Title_Boxes_Artifact.png"
+    },
+    {
+        "index": 128,
+        "name": "G",
+        "folder_path": "Name & Title Boxes",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 306,
+            "top": 338,
+            "right": 2956,
+            "bottom": 2733,
+            "width": 2650,
+            "height": 2395
+        },
+        "image_path": "layer_128_Name__Title_Boxes_G.png"
+    },
+    {
+        "index": 129,
+        "name": "R",
+        "folder_path": "Name & Title Boxes",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 306,
+            "top": 338,
+            "right": 2956,
+            "bottom": 2733,
+            "width": 2650,
+            "height": 2395
+        },
+        "image_path": "layer_129_Name__Title_Boxes_R.png"
+    },
+    {
+        "index": 130,
+        "name": "B",
+        "folder_path": "Name & Title Boxes",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 306,
+            "top": 338,
+            "right": 2956,
+            "bottom": 2733,
+            "width": 2650,
+            "height": 2395
+        },
+        "image_path": "layer_130_Name__Title_Boxes_B.png"
+    },
+    {
+        "index": 131,
+        "name": "U",
+        "folder_path": "Name & Title Boxes",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 306,
+            "top": 338,
+            "right": 2956,
+            "bottom": 2733,
+            "width": 2650,
+            "height": 2395
+        },
+        "image_path": "layer_131_Name__Title_Boxes_U.png"
+    },
+    {
+        "index": 132,
+        "name": "W",
+        "folder_path": "Name & Title Boxes",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 306,
+            "top": 338,
+            "right": 2956,
+            "bottom": 2733,
+            "width": 2650,
+            "height": 2395
+        },
+        "image_path": "layer_132_Name__Title_Boxes_W.png"
+    },
+    {
+        "index": 133,
+        "name": "PT Box",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 134,
+        "name": "Vehicle",
+        "folder_path": "PT Box",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_134_PT_Box_Vehicle.png"
+    },
+    {
+        "index": 135,
+        "name": "Gold",
+        "folder_path": "PT Box",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_135_PT_Box_Gold.png"
+    },
+    {
+        "index": 136,
+        "name": "Land",
+        "folder_path": "PT Box",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_136_PT_Box_Land.png"
+    },
+    {
+        "index": 137,
+        "name": "Colorless",
+        "folder_path": "PT Box",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_137_PT_Box_Colorless.png"
+    },
+    {
+        "index": 138,
+        "name": "Artifact",
+        "folder_path": "PT Box",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_138_PT_Box_Artifact.png"
+    },
+    {
+        "index": 139,
+        "name": "G",
+        "folder_path": "PT Box",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_139_PT_Box_G.png"
+    },
+    {
+        "index": 140,
+        "name": "R",
+        "folder_path": "PT Box",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_140_PT_Box_R.png"
+    },
+    {
+        "index": 141,
+        "name": "B",
+        "folder_path": "PT Box",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_141_PT_Box_B.png"
+    },
+    {
+        "index": 142,
+        "name": "U",
+        "folder_path": "PT Box",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_142_PT_Box_U.png"
+    },
+    {
+        "index": 143,
+        "name": "W",
+        "folder_path": "PT Box",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_143_PT_Box_W.png"
+    },
+    {
+        "index": 144,
+        "name": "PT Box Dark",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 145,
+        "name": "Gold",
+        "folder_path": "PT Box Dark",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_145_PT_Box_Dark_Gold.png"
+    },
+    {
+        "index": 146,
+        "name": "Land",
+        "folder_path": "PT Box Dark",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_146_PT_Box_Dark_Land.png"
+    },
+    {
+        "index": 147,
+        "name": "Colorless",
+        "folder_path": "PT Box Dark",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_147_PT_Box_Dark_Colorless.png"
+    },
+    {
+        "index": 148,
+        "name": "Artifact",
+        "folder_path": "PT Box Dark",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_148_PT_Box_Dark_Artifact.png"
+    },
+    {
+        "index": 149,
+        "name": "G",
+        "folder_path": "PT Box Dark",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_149_PT_Box_Dark_G.png"
+    },
+    {
+        "index": 150,
+        "name": "R",
+        "folder_path": "PT Box Dark",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_150_PT_Box_Dark_R.png"
+    },
+    {
+        "index": 151,
+        "name": "B",
+        "folder_path": "PT Box Dark",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_151_PT_Box_Dark_B.png"
+    },
+    {
+        "index": 152,
+        "name": "U",
+        "folder_path": "PT Box Dark",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_152_PT_Box_Dark_U.png"
+    },
+    {
+        "index": 153,
+        "name": "W",
+        "folder_path": "PT Box Dark",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2441,
+            "top": 3847,
+            "right": 2992,
+            "bottom": 4142,
+            "width": 551,
+            "height": 295
+        },
+        "image_path": "layer_153_PT_Box_Dark_W.png"
+    },
+    {
+        "index": 154,
+        "name": "Color Indicator",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 155,
+        "name": "UBR",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_155_Color_Indicator_UBR.png"
+    },
+    {
+        "index": 156,
+        "name": "RW",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_156_Color_Indicator_RW.png"
+    },
+    {
+        "index": 157,
+        "name": "UR",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_157_Color_Indicator_UR.png"
+    },
+    {
+        "index": 158,
+        "name": "GU",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_158_Color_Indicator_GU.png"
+    },
+    {
+        "index": 159,
+        "name": "BG",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_159_Color_Indicator_BG.png"
+    },
+    {
+        "index": 160,
+        "name": "WB",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_160_Color_Indicator_WB.png"
+    },
+    {
+        "index": 161,
+        "name": "GW",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_161_Color_Indicator_GW.png"
+    },
+    {
+        "index": 162,
+        "name": "RG",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_162_Color_Indicator_RG.png"
+    },
+    {
+        "index": 163,
+        "name": "BR",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_163_Color_Indicator_BR.png"
+    },
+    {
+        "index": 164,
+        "name": "UB",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_164_Color_Indicator_UB.png"
+    },
+    {
+        "index": 165,
+        "name": "WU",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_165_Color_Indicator_WU.png"
+    },
+    {
+        "index": 166,
+        "name": "G",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_166_Color_Indicator_G.png"
+    },
+    {
+        "index": 167,
+        "name": "R",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_167_Color_Indicator_R.png"
+    },
+    {
+        "index": 168,
+        "name": "B",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_168_Color_Indicator_B.png"
+    },
+    {
+        "index": 169,
+        "name": "U",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_169_Color_Indicator_U.png"
+    },
+    {
+        "index": 170,
+        "name": "W",
+        "folder_path": "Color Indicator",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 367,
+            "top": 2550,
+            "right": 496,
+            "bottom": 2679,
+            "width": 129,
+            "height": 129
+        },
+        "image_path": "layer_170_Color_Indicator_W.png"
+    },
+    {
+        "index": 171,
+        "name": "Text and Icons",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 389,
+            "top": 381,
+            "right": 2911,
+            "bottom": 2683,
+            "width": 2522,
+            "height": 2302
+        }
+    },
+    {
+        "index": 172,
+        "name": "Divider",
+        "folder_path": "Text and Icons",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 217,
+        "bbox": {
+            "left": 371,
+            "top": 3304,
+            "right": 2893,
+            "bottom": 3338,
+            "width": 2522,
+            "height": 34
+        },
+        "image_path": "layer_172_Text_and_Icons_Divider.png"
+    },
+    {
+        "index": 173,
+        "name": "Textbox Reference",
+        "folder_path": "Text and Icons",
+        "type": "shape",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 347,
+            "top": 2750,
+            "right": 2916,
+            "bottom": 3994,
+            "width": 2569,
+            "height": 1244
+        },
+        "image_path": "layer_173_Text_and_Icons_Textbox_Reference.png"
+    },
+    {
+        "index": 174,
+        "name": "PT Reference",
+        "folder_path": "Text and Icons",
+        "type": "shape",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2466,
+            "top": 3844,
+            "right": 2940,
+            "bottom": 4108,
+            "width": 474,
+            "height": 264
+        },
+        "image_path": "layer_174_Text_and_Icons_PT_Reference.png"
+    },
+    {
+        "index": 175,
+        "name": "Expansion Reference",
+        "folder_path": "Text and Icons",
+        "type": "shape",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2726,
+            "top": 2521,
+            "right": 2899,
+            "bottom": 2700,
+            "width": 173,
+            "height": 179
+        },
+        "image_path": "layer_175_Text_and_Icons_Expansion_Reference.png"
+    },
+    {
+        "index": 176,
+        "name": "Rules Text - Creature",
+        "folder_path": "Text and Icons",
+        "type": "type",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 389,
+            "top": 2794,
+            "right": 1656,
+            "bottom": 2900,
+            "width": 1267,
+            "height": 106
+        },
+        "text_content": "Words words words",
+        "text_box": {
+            "left": 389.0,
+            "top": 2772.09814453125,
+            "right": 2875.0,
+            "bottom": 4390.0,
+            "width": 2486.0,
+            "height": 1617.90185546875
+        },
+        "image_path": "layer_176_Text_and_Icons_Rules_Text__Creature.png"
+    },
+    {
+        "index": 177,
+        "name": "Rules Text - Noncreature",
+        "folder_path": "Text and Icons",
+        "type": "type",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 389,
+            "top": 2794,
+            "right": 1656,
+            "bottom": 2900,
+            "width": 1267,
+            "height": 106
+        },
+        "text_content": "Words words words",
+        "text_box": {
+            "left": 389.0,
+            "top": 2772.09829711914,
+            "right": 2874.9999999999995,
+            "bottom": 4389.999877929687,
+            "width": 2485.9999999999995,
+            "height": 1617.9015808105464
+        },
+        "image_path": "layer_177_Text_and_Icons_Rules_Text__Noncreature.png"
+    },
+    {
+        "index": 178,
+        "name": "Typeline Shift",
+        "folder_path": "Text and Icons",
+        "type": "type",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 518,
+            "top": 2552,
+            "right": 1799,
+            "bottom": 2683,
+            "width": 1281,
+            "height": 131
+        },
+        "text_content": "Supertype — Subtype",
+        "text_box": {
+            "left": 514.2658193432974,
+            "top": 2537.580361081925,
+            "right": 1802.3320972858157,
+            "bottom": 2682.541354540168,
+            "width": 1288.0662779425184,
+            "height": 144.96099345824297
+        },
+        "image_path": "layer_178_Text_and_Icons_Typeline_Shift.png"
+    },
+    {
+        "index": 179,
+        "name": "Typeline",
+        "folder_path": "Text and Icons",
+        "type": "type",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 389,
+            "top": 2552,
+            "right": 1670,
+            "bottom": 2683,
+            "width": 1281,
+            "height": 131
+        },
+        "text_content": "Supertype — Subtype ",
+        "text_box": {
+            "left": 385.2147244527865,
+            "top": 2537.580361081925,
+            "right": 1705.8583575504144,
+            "bottom": 2682.541354540168,
+            "width": 1320.6436330976278,
+            "height": 144.96099345824297
+        },
+        "image_path": "layer_179_Text_and_Icons_Typeline.png"
+    },
+    {
+        "index": 180,
+        "name": "Power / Toughness",
+        "folder_path": "Text and Icons",
+        "type": "type",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 2603,
+            "top": 3911,
+            "right": 2852,
+            "bottom": 4037,
+            "width": 249,
+            "height": 126
+        },
+        "text_content": "0/0",
+        "text_box": {
+            "left": 2595.8619975523115,
+            "top": 3895.6386028270003,
+            "right": 2858.276364028213,
+            "bottom": 4070.1629666196604,
+            "width": 262.41436647590143,
+            "height": 174.52436379265993
+        },
+        "image_path": "layer_180_Text_and_Icons_Power__Toughness.png"
+    },
+    {
+        "index": 181,
+        "name": "Mana Cost",
+        "folder_path": "Text and Icons",
+        "type": "type",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 2045,
+            "top": 381,
+            "right": 2911,
+            "bottom": 509,
+            "width": 866,
+            "height": 128
+        },
+        "text_content": "Mana Cost",
+        "text_box": {
+            "left": 2042.2614083439457,
+            "top": 355.74631313689406,
+            "right": 2912.7277418863728,
+            "bottom": 550.704624245876,
+            "width": 870.466333542427,
+            "height": 194.95831110898186
+        },
+        "image_path": "layer_181_Text_and_Icons_Mana_Cost.png"
+    },
+    {
+        "index": 182,
+        "name": "Card Name",
+        "folder_path": "Text and Icons",
+        "type": "type",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 393,
+            "top": 396,
+            "right": 1222,
+            "bottom": 541,
+            "width": 829,
+            "height": 145
+        },
+        "text_content": "CARDNAME",
+        "text_box": {
+            "left": 386.3202982159127,
+            "top": 377.4872775986327,
+            "right": 1228.6629789868982,
+            "bottom": 549.4837943592905,
+            "width": 842.3426807709855,
+            "height": 171.9965167606578
+        },
+        "image_path": "layer_182_Text_and_Icons_Card_Name.png"
+    },
+    {
+        "index": 183,
+        "name": "Legal",
+        "folder_path": "",
+        "type": "group",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 331,
+            "top": 4045,
+            "right": 643,
+            "bottom": 4176,
+            "width": 312,
+            "height": 131
+        }
+    },
+    {
+        "index": 184,
+        "name": "Collector",
+        "folder_path": "Legal",
+        "type": "group",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "width": 0,
+            "height": 0
+        }
+    },
+    {
+        "index": 185,
+        "name": "Bottom",
+        "folder_path": "Legal/Collector",
+        "type": "type",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 329,
+            "top": 4122,
+            "right": 1002,
+            "bottom": 4179,
+            "width": 673,
+            "height": 57
+        },
+        "text_content": "SET • EN aArtist",
+        "text_box": {
+            "left": 326.458594103066,
+            "top": 4112.90079232316,
+            "right": 1001.2452869242622,
+            "bottom": 4198.634851064422,
+            "width": 674.7866928211963,
+            "height": 85.73405874126153
+        },
+        "image_path": "layer_185_Legal_Collector_Bottom.png"
+    },
+    {
+        "index": 186,
+        "name": "Top",
+        "folder_path": "Legal/Collector",
+        "type": "type",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 331,
+            "top": 4047,
+            "right": 764,
+            "bottom": 4111,
+            "width": 433,
+            "height": 64
+        },
+        "text_content": "001/999 M",
+        "text_box": {
+            "left": 327.4585941030662,
+            "top": 4044.1751628088114,
+            "right": 778.5490553328223,
+            "bottom": 4121.049133997581,
+            "width": 451.090461229756,
+            "height": 76.87397118876962
+        },
+        "image_path": "layer_186_Legal_Collector_Top.png"
+    },
+    {
+        "index": 187,
+        "name": "Set",
+        "folder_path": "Legal",
+        "type": "type",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 357,
+            "top": 4128,
+            "right": 498,
+            "bottom": 4176,
+            "width": 141,
+            "height": 48
+        },
+        "text_content": " • EN",
+        "text_box": {
+            "left": 329.4731926432121,
+            "top": 4117.4895453794425,
+            "right": 503.79843740755405,
+            "bottom": 4194.363516568212,
+            "width": 174.32524476434193,
+            "height": 76.87397118876962
+        },
+        "image_path": "layer_187_Legal_Set.png"
+    },
+    {
+        "index": 188,
+        "name": "Artist",
+        "folder_path": "Legal",
+        "type": "type",
+        "visible": true,
+        "opacity": 255,
+        "bbox": {
+            "left": 331,
+            "top": 4045,
+            "right": 643,
+            "bottom": 4102,
+            "width": 312,
+            "height": 57
+        },
+        "text_content": "aArtist",
+        "text_box": {
+            "left": 329.4731926432121,
+            "top": 4035.8009066747777,
+            "right": 641.6167894316045,
+            "bottom": 4121.534965416039,
+            "width": 312.1435967883925,
+            "height": 85.73405874126098
+        },
+        "image_path": "layer_188_Legal_Artist.png"
+    },
+    {
+        "index": 189,
+        "name": "Border Crop",
+        "folder_path": "",
+        "type": "pixel",
+        "visible": false,
+        "opacity": 255,
+        "bbox": {
+            "left": 0,
+            "top": 0,
+            "right": 3264,
+            "bottom": 4440,
+            "width": 3264,
+            "height": 4440
+        },
+        "image_path": "layer_189_Border_Crop.png"
+    }
+]
