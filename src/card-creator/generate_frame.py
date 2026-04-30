@@ -10,6 +10,7 @@ def sanitize_id(name):
     return safe_name
 
 from logic_bridge import resolve_layer_logic
+from defaults_bridge import get_layer_defaults
 
 
 def generate_frame_json(metadata_path, output_path=None):
@@ -55,22 +56,26 @@ def generate_frame_json(metadata_path, output_path=None):
             logic_fields = resolve_layer_logic(layer['name'], template_name=template_dir_name)
             
             if not logic_fields:
+                defaults = get_layer_defaults(layer_id, template_dir_name)
                 field_data = {
                     "x": x, "y": y, "width": width, "height": height,
-                    "font": "Arial", "fontSize": 12, "fontColor": "#000000",
-                    "alignment": "left", "verticalAlign": "top", "shrinkToFit": True
+                    **defaults
                 }
+                if layer.get('font_name'):
+                    field_data['font'] = layer['font_name']
                 textFields[layer_id] = field_data
             else:
                 for lf in logic_fields:
                     suffix = lf.get("name_suffix", "")
                     actual_layer_id = f"{layer_id}_{sanitize_id(suffix)}" if suffix else layer_id
                     
+                    defaults = get_layer_defaults(actual_layer_id, template_dir_name)
                     field_data = {
                         "x": x, "y": y, "width": width, "height": height,
-                        "font": "Arial", "fontSize": 12, "fontColor": "#000000",
-                        "alignment": "left", "verticalAlign": "top", "shrinkToFit": True
+                        **defaults
                     }
+                    if layer.get('font_name'):
+                        field_data['font'] = layer['font_name']
                     if lf.get("logic"):
                         field_data["logic"] = lf["logic"]
                     

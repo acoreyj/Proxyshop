@@ -486,11 +486,11 @@
             "width": 18.4,
             "height": 4.12,
             "font": "Arial",
-            "fontSize": 12,
+            "fontSize": 15,
             "fontColor": "#000000",
             "alignment": "left",
             "verticalAlign": "top",
-            "shrinkToFit": true,
+            "shrinkToFit": false,
             "logic": [
                 {
                     "action": "populate_text",
