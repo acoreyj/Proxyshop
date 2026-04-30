@@ -28,6 +28,7 @@ def generate_frame_json(metadata_path, output_path=None):
 
     regions = {}
     textFields = {}
+    imageSlots = {}
     
     # Maps for building variants
     static_assets = {} # region_id -> image_path
@@ -83,6 +84,15 @@ def generate_frame_json(metadata_path, output_path=None):
 
                     textFields[actual_layer_id] = field_data
         elif 'image_path' in layer:
+            layer_name_lower = layer['name'].lower()
+            if layer_name_lower in ['art frame', 'full art frame']:
+                image_slot_id = sanitize_id(layer['name'])
+                imageSlots[image_slot_id] = {
+                    "x": x, "y": y, "width": width, "height": height,
+                    "zIndex": z_index, "opacity": opacity, "blendMode": layer.get('blendMode', 'normal')
+                }
+                continue
+
             # Determine if this belongs to a variant group or is static
             folder_path = layer.get('folder_path', '')
             
@@ -99,6 +109,8 @@ def generate_frame_json(metadata_path, output_path=None):
                     }
                     if region_logic:
                         regions[region_id]["logic"] = region_logic
+                    if 'pt_box' in region_id or 'pt box' in region_id.replace('_', ' '):
+                        regions[region_id]["zIndex"] += 1000
                 static_assets[region_id] = layer['image_path']
             else:
                 # Variant region
@@ -118,6 +130,8 @@ def generate_frame_json(metadata_path, output_path=None):
                     }
                     if region_logic:
                         regions[region_id]["logic"] = region_logic
+                    if 'pt_box' in region_id or 'pt box' in region_id.replace('_', ' '):
+                        regions[region_id]["zIndex"] += 1000
                 
                 # If subsequent variants in this region have a bigger bbox, update it to fully encompass
                 # Or just map the image. TT Card Creator uses the region bbox to constrain.
@@ -166,14 +180,7 @@ def generate_frame_json(metadata_path, output_path=None):
         },
         "regions": regions,
         "textFields": textFields,
-        "imageSlots": {
-            "art": {
-                "x": 3,
-                "y": 12,
-                "width": 63,
-                "height": 46.2
-            }
-        },
+        "imageSlots": imageSlots,
         "colorVariants": colorVariants
     }
 

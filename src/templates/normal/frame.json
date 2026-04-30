@@ -7,26 +7,6 @@
         "supportsHybrid": false
     },
     "regions": {
-        "full_art_frame": {
-            "x": 5.24,
-            "y": 5.37,
-            "width": 58.48,
-            "height": 79.52,
-            "zIndex": 189,
-            "opacity": 1.0,
-            "blendMode": "normal",
-            "description": "Full Art Frame"
-        },
-        "art_frame": {
-            "x": 7.52,
-            "y": 12.83,
-            "width": 53.93,
-            "height": 39.22,
-            "zIndex": 188,
-            "opacity": 1.0,
-            "blendMode": "normal",
-            "description": "Art Frame"
-        },
         "background": {
             "x": 5.33,
             "y": 5.45,
@@ -166,7 +146,7 @@
             "y": 81.3,
             "width": 11.64,
             "height": 6.23,
-            "zIndex": 56,
+            "zIndex": 1056,
             "opacity": 1.0,
             "blendMode": "normal",
             "description": "PT Box",
@@ -187,7 +167,7 @@
             "y": 81.3,
             "width": 11.64,
             "height": 6.23,
-            "zIndex": 45,
+            "zIndex": 1045,
             "opacity": 1.0,
             "blendMode": "normal",
             "description": "PT Box Dark",
@@ -586,11 +566,23 @@
         }
     },
     "imageSlots": {
-        "art": {
-            "x": 3,
-            "y": 12,
-            "width": 63,
-            "height": 46.2
+        "full_art_frame": {
+            "x": 5.24,
+            "y": 5.37,
+            "width": 58.48,
+            "height": 79.52,
+            "zIndex": 189,
+            "opacity": 1.0,
+            "blendMode": "normal"
+        },
+        "art_frame": {
+            "x": 7.52,
+            "y": 12.83,
+            "width": 53.93,
+            "height": 39.22,
+            "zIndex": 188,
+            "opacity": 1.0,
+            "blendMode": "normal"
         }
     },
     "colorVariants": {
@@ -598,8 +590,6 @@
             "displayName": "Vehicle",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -612,8 +602,6 @@
             "displayName": "Gold",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -631,8 +619,6 @@
             "displayName": "Land",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -649,8 +635,6 @@
             "displayName": "Colorless",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -667,8 +651,6 @@
             "displayName": "Artifact",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -687,8 +669,6 @@
                 "G"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -709,8 +689,6 @@
                 "R"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -731,8 +709,6 @@
                 "B"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -753,8 +729,6 @@
                 "U"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -775,8 +749,6 @@
                 "W"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -798,8 +770,6 @@
                 "W"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -819,8 +789,6 @@
                 "R"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -840,8 +808,6 @@
                 "U"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -861,8 +827,6 @@
                 "G"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -882,8 +846,6 @@
                 "B"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -903,8 +865,6 @@
                 "W"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -924,8 +884,6 @@
                 "G"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -945,8 +903,6 @@
                 "R"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -966,8 +922,6 @@
                 "B"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -987,8 +941,6 @@
                 "U"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1005,8 +957,6 @@
             "displayName": "Textbox",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1017,8 +967,6 @@
             "displayName": "Typeline",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1029,8 +977,6 @@
             "displayName": "Name",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1041,8 +987,6 @@
             "displayName": "Legendary Border",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1053,8 +997,6 @@
             "displayName": "Normal Border",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1065,8 +1007,6 @@
             "displayName": "Full Art Border (leave on)",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1081,8 +1021,6 @@
                 "R"
             ],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1093,8 +1031,6 @@
             "displayName": "Divider",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1105,8 +1041,6 @@
             "displayName": "Textbox Reference",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1117,8 +1051,6 @@
             "displayName": "PT Reference",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
@@ -1129,8 +1061,6 @@
             "displayName": "Expansion Reference",
             "colors": [],
             "assets": {
-                "full_art_frame": "layer_1_Full_Art_Frame.png",
-                "art_frame": "layer_2_Art_Frame.png",
                 "shadows": "layer_56_Shadows.png",
                 "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
