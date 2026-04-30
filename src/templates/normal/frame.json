@@ -63,7 +63,7 @@
             "blendMode": "normal",
             "description": "Shadows"
         },
-        "hollow_crown_shadow": {
+        "hollow_crown_shadow_companion": {
             "x": 0.0,
             "y": 0.0,
             "width": 68.98,
@@ -71,7 +71,39 @@
             "zIndex": 133,
             "opacity": 1.0,
             "blendMode": "normal",
-            "description": "Hollow Crown Shadow"
+            "description": "Hollow Crown Shadow",
+            "logic": [
+                {
+                    "apiField": "frame_effects",
+                    "condition": "includes",
+                    "value": "companion",
+                    "action": "show"
+                }
+            ]
+        },
+        "hollow_crown_shadow_nyx": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 68.98,
+            "height": 93.83,
+            "zIndex": 133,
+            "opacity": 1.0,
+            "blendMode": "normal",
+            "description": "Hollow Crown Shadow",
+            "logic": [
+                {
+                    "apiField": "frame_effects",
+                    "condition": "includes",
+                    "value": "nyxtouched",
+                    "action": "show"
+                },
+                {
+                    "apiField": "type_line",
+                    "condition": "includes",
+                    "value": "Legendary",
+                    "action": "show"
+                }
+            ]
         },
         "land_pinlines_textbox": {
             "x": 6.02,
@@ -591,7 +623,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_4_Background_Vehicle.png",
                 "nyx": "layer_36_Nyx_Vehicle.png",
@@ -603,7 +636,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_5_Background_Gold.png",
                 "nyx": "layer_37_Nyx_Gold.png",
@@ -620,7 +654,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_6_Background_Land.png",
                 "nyx": "layer_38_Nyx_Land.png",
@@ -636,7 +671,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_7_Background_Colorless.png",
                 "nyx": "layer_39_Nyx_Colorless.png",
@@ -652,7 +688,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_8_Background_Artifact.png",
                 "nyx": "layer_40_Nyx_Artifact.png",
@@ -670,7 +707,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_9_Background_G.png",
                 "nyx": "layer_41_Nyx_G.png",
@@ -690,7 +728,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_10_Background_R.png",
                 "nyx": "layer_42_Nyx_R.png",
@@ -710,7 +749,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_11_Background_B.png",
                 "nyx": "layer_43_Nyx_B.png",
@@ -730,7 +770,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_12_Background_U.png",
                 "nyx": "layer_44_Nyx_U.png",
@@ -750,7 +791,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_13_Background_W.png",
                 "nyx": "layer_45_Nyx_W.png",
@@ -771,7 +813,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_14_Background_RW.png",
                 "companion": "layer_25_Companion_RW.png",
@@ -790,7 +833,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_15_Background_UR.png",
                 "companion": "layer_26_Companion_UR.png",
@@ -809,7 +853,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_16_Background_GU.png",
                 "companion": "layer_27_Companion_GU.png",
@@ -828,7 +873,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_17_Background_BG.png",
                 "companion": "layer_28_Companion_BG.png",
@@ -847,7 +893,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_18_Background_WB.png",
                 "companion": "layer_29_Companion_WB.png",
@@ -866,7 +913,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_19_Background_GW.png",
                 "companion": "layer_30_Companion_GW.png",
@@ -885,7 +933,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_20_Background_RG.png",
                 "companion": "layer_31_Companion_RG.png",
@@ -904,7 +953,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_21_Background_BR.png",
                 "companion": "layer_32_Companion_BR.png",
@@ -923,7 +973,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_22_Background_UB.png",
                 "companion": "layer_33_Companion_UB.png",
@@ -942,7 +993,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "background": "layer_23_Background_WU.png",
                 "companion": "layer_34_Companion_WU.png",
@@ -958,7 +1010,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "overlay": "layer_116_Overlay_Textbox.png"
             }
@@ -968,7 +1021,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "overlay": "layer_117_Overlay_Typeline.png"
             }
@@ -978,7 +1032,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "overlay": "layer_118_Overlay_Name.png"
             }
@@ -988,7 +1043,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "border": "layer_120_Border_Legendary_Border.png"
             }
@@ -998,7 +1054,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "border": "layer_121_Border_Normal_Border.png"
             }
@@ -1008,7 +1065,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "border": "layer_122_Border_Full_Art_Border_leave_on.png"
             }
@@ -1022,7 +1080,8 @@
             ],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "color_indicator": "layer_155_Color_Indicator_UBR.png"
             }
@@ -1032,7 +1091,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "text_and_icons": "layer_172_Text_and_Icons_Divider.png"
             }
@@ -1042,7 +1102,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "text_and_icons": "layer_173_Text_and_Icons_Textbox_Reference.png"
             }
@@ -1052,7 +1113,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "text_and_icons": "layer_174_Text_and_Icons_PT_Reference.png"
             }
@@ -1062,7 +1124,8 @@
             "colors": [],
             "assets": {
                 "shadows": "layer_56_Shadows.png",
-                "hollow_crown_shadow": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_companion": "layer_57_Hollow_Crown_Shadow.png",
+                "hollow_crown_shadow_nyx": "layer_57_Hollow_Crown_Shadow.png",
                 "border_crop": "layer_189_Border_Crop.png",
                 "text_and_icons": "layer_175_Text_and_Icons_Expansion_Reference.png"
             }

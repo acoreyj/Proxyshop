@@ -98,46 +98,73 @@ def generate_frame_json(metadata_path, output_path=None):
             
             if not folder_path:
                 # Static region
-                region_id = sanitize_id(layer['name'])
-                if region_id not in regions:
-                    region_logics = resolve_layer_logic(layer['name'], template_name=template_dir_name)
-                    region_logic = region_logics[0]['logic'] if region_logics else []
-                    regions[region_id] = {
-                        "x": x, "y": y, "width": width, "height": height,
-                        "zIndex": z_index, "opacity": opacity, "blendMode": "normal",
-                        "description": layer['name']
-                    }
-                    if region_logic:
-                        regions[region_id]["logic"] = region_logic
-                    if 'pt_box' in region_id or 'pt box' in region_id.replace('_', ' '):
-                        regions[region_id]["zIndex"] += 1000
-                static_assets[region_id] = layer['image_path']
+                base_region_id = sanitize_id(layer['name'])
+                region_logics = resolve_layer_logic(layer['name'], template_name=template_dir_name)
+                
+                if not region_logics:
+                    if base_region_id not in regions:
+                        regions[base_region_id] = {
+                            "x": x, "y": y, "width": width, "height": height,
+                            "zIndex": z_index, "opacity": opacity, "blendMode": "normal",
+                            "description": layer['name']
+                        }
+                        if 'pt_box' in base_region_id or 'pt box' in base_region_id.replace('_', ' '):
+                            regions[base_region_id]["zIndex"] += 1000
+                    static_assets[base_region_id] = layer['image_path']
+                else:
+                    for rl in region_logics:
+                        suffix = rl.get("name_suffix", "")
+                        actual_region_id = f"{base_region_id}_{sanitize_id(suffix)}" if suffix else base_region_id
+                        
+                        if actual_region_id not in regions:
+                            regions[actual_region_id] = {
+                                "x": x, "y": y, "width": width, "height": height,
+                                "zIndex": z_index, "opacity": opacity, "blendMode": "normal",
+                                "description": layer['name']
+                            }
+                            if rl.get("logic"):
+                                regions[actual_region_id]["logic"] = rl["logic"]
+                            if 'pt_box' in actual_region_id or 'pt box' in actual_region_id.replace('_', ' '):
+                                regions[actual_region_id]["zIndex"] += 1000
+                        static_assets[actual_region_id] = layer['image_path']
             else:
                 # Variant region
-                region_id = sanitize_id(folder_path)
+                folder_path = layer.get('folder_path', '')
+                base_region_id = sanitize_id(folder_path)
                 variant_name = layer['name']
                 variant_id = sanitize_id(variant_name)
                 variant_names_original[variant_id] = variant_name
                 
                 # Register region if not exists (using the first variant's bbox as standard)
-                if region_id not in regions:
-                    region_logics = resolve_layer_logic(folder_path, template_name=template_dir_name) # Use folder path for variant groups
-                    region_logic = region_logics[0]['logic'] if region_logics else []
-                    regions[region_id] = {
-                        "x": x, "y": y, "width": width, "height": height,
-                        "zIndex": z_index, "opacity": opacity, "blendMode": "normal",
-                        "description": folder_path
-                    }
-                    if region_logic:
-                        regions[region_id]["logic"] = region_logic
-                    if 'pt_box' in region_id or 'pt box' in region_id.replace('_', ' '):
-                        regions[region_id]["zIndex"] += 1000
+                region_logics = resolve_layer_logic(folder_path, template_name=template_dir_name) # Use folder path for variant groups
                 
-                # If subsequent variants in this region have a bigger bbox, update it to fully encompass
-                # Or just map the image. TT Card Creator uses the region bbox to constrain.
-                # Usually variant layers within a folder are identically sized.
-                
-                variant_assets[variant_id][region_id] = layer['image_path']
+                if not region_logics:
+                    if base_region_id not in regions:
+                        regions[base_region_id] = {
+                            "x": x, "y": y, "width": width, "height": height,
+                            "zIndex": z_index, "opacity": opacity, "blendMode": "normal",
+                            "description": folder_path
+                        }
+                        if 'pt_box' in base_region_id or 'pt box' in base_region_id.replace('_', ' '):
+                            regions[base_region_id]["zIndex"] += 1000
+                    variant_assets[variant_id][base_region_id] = layer['image_path']
+                else:
+                    for rl in region_logics:
+                        suffix = rl.get("name_suffix", "")
+                        actual_region_id = f"{base_region_id}_{sanitize_id(suffix)}" if suffix else base_region_id
+                        
+                        if actual_region_id not in regions:
+                            regions[actual_region_id] = {
+                                "x": x, "y": y, "width": width, "height": height,
+                                "zIndex": z_index, "opacity": opacity, "blendMode": "normal",
+                                "description": folder_path
+                            }
+                            if rl.get("logic"):
+                                regions[actual_region_id]["logic"] = rl["logic"]
+                            if 'pt_box' in actual_region_id or 'pt box' in actual_region_id.replace('_', ' '):
+                                regions[actual_region_id]["zIndex"] += 1000
+                        
+                        variant_assets[variant_id][actual_region_id] = layer['image_path']
 
     # Now assemble the colorVariants
     colorVariants = {}

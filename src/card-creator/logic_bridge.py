@@ -145,6 +145,19 @@ TEMPLATE_LOGIC = {
         "legendary crown": {
             "show": {"apiField": "type_line", "condition": "includes", "value": "Legendary"}
         },
+        "hollow crown shadow": [
+            {
+                "name_suffix": "companion",
+                "show": {"apiField": "frame_effects", "condition": "includes", "value": "companion"}
+            },
+            {
+                "name_suffix": "nyx",
+                "show": [
+                    {"apiField": "frame_effects", "condition": "includes", "value": "nyxtouched"},
+                    {"apiField": "type_line", "condition": "includes", "value": "Legendary"}
+                ]
+            }
+        ],
         "nyx": {
             "show": {"apiField": "frame_effects", "condition": "includes", "value": "nyxtouched"}
         },
