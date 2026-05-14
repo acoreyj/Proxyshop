@@ -2993,6 +2993,7 @@
             "height": 106
         },
         "text_content": "Words words words",
+        "font_name": "PlantinMTPro-Regular",
         "text_box": {
             "left": 389.0,
             "top": 2772.09814453125,
@@ -3019,6 +3020,7 @@
             "height": 106
         },
         "text_content": "Words words words",
+        "font_name": "PlantinMTPro-Regular",
         "text_box": {
             "left": 389.0,
             "top": 2772.09829711914,
@@ -3045,6 +3047,7 @@
             "height": 131
         },
         "text_content": "Supertype — Subtype",
+        "font_name": "BelerenProxy-Bold",
         "text_box": {
             "left": 514.2658193432974,
             "top": 2537.580361081925,
@@ -3071,6 +3074,7 @@
             "height": 131
         },
         "text_content": "Supertype — Subtype ",
+        "font_name": "BelerenProxy-Bold",
         "text_box": {
             "left": 385.2147244527865,
             "top": 2537.580361081925,
@@ -3097,6 +3101,7 @@
             "height": 126
         },
         "text_content": "0/0",
+        "font_name": "Beleren-Bold",
         "text_box": {
             "left": 2595.8619975523115,
             "top": 3895.6386028270003,
@@ -3123,6 +3128,7 @@
             "height": 128
         },
         "text_content": "Mana Cost",
+        "font_name": "PlantinMTPro-Regular",
         "text_box": {
             "left": 2042.2614083439457,
             "top": 355.74631313689406,
@@ -3149,6 +3155,7 @@
             "height": 145
         },
         "text_content": "CARDNAME",
+        "font_name": "BelerenProxy-Bold",
         "text_box": {
             "left": 386.3202982159127,
             "top": 377.4872775986327,
@@ -3207,6 +3214,7 @@
             "height": 57
         },
         "text_content": "SET • EN aArtist",
+        "font_name": "BelerenSmallCaps-Bold",
         "text_box": {
             "left": 326.458594103066,
             "top": 4112.90079232316,
@@ -3233,6 +3241,7 @@
             "height": 64
         },
         "text_content": "001/999 M",
+        "font_name": "Gotham-Medium",
         "text_box": {
             "left": 327.4585941030662,
             "top": 4044.1751628088114,
@@ -3259,6 +3268,7 @@
             "height": 48
         },
         "text_content": " • EN",
+        "font_name": "Gotham-Medium",
         "text_box": {
             "left": 329.4731926432121,
             "top": 4117.4895453794425,
@@ -3285,6 +3295,7 @@
             "height": 57
         },
         "text_content": "aArtist",
+        "font_name": "BelerenSmallCaps-Bold",
         "text_box": {
             "left": 329.4731926432121,
             "top": 4035.8009066747777,

@@ -78,7 +78,8 @@ TEMPLATE_LOGIC = {
             "action": "populate_text",
             "apiField": ["power", "toughness"],
             "format": "{power}/{toughness}",
-            "show": {"apiField": "type_line", "condition": "includes_any", "value": ["Creature", "Vehicle"]}
+            "show": {"apiField": "type_line", "condition": "includes_any", "value": ["Creature", "Vehicle"]},
+            "verticalCenterIfSingleLine": True
         },
 
         # Name and Typeline
@@ -88,7 +89,8 @@ TEMPLATE_LOGIC = {
             "show": [
                 {"apiField": "name", "condition": "exists"},
                 {"apiField": "layout", "condition": "includes_any", "value": ["transform", "modal_dfc", "reversible_card"], "invert": True}
-            ]
+            ],
+            "verticalCenterIfSingleLine": True
         },
         "card name shift": {
             "action": "populate_text", 
@@ -96,7 +98,8 @@ TEMPLATE_LOGIC = {
             "show": [
                 {"apiField": "name", "condition": "exists"},
                 {"apiField": "layout", "condition": "includes_any", "value": ["transform", "modal_dfc", "reversible_card"]}
-            ]
+            ],
+            "verticalCenterIfSingleLine": True
         },
         "typeline": {
             "action": "populate_text", 
@@ -104,7 +107,8 @@ TEMPLATE_LOGIC = {
             "show": [
                 {"apiField": "type_line", "condition": "exists"},
                 {"apiField": "color_indicator", "condition": "exists", "invert": True}
-            ]
+            ],
+            "verticalCenterIfSingleLine": True
         },
         "typeline shift": {
             "action": "populate_text", 
@@ -112,7 +116,8 @@ TEMPLATE_LOGIC = {
             "show": [
                 {"apiField": "type_line", "condition": "exists"},
                 {"apiField": "color_indicator", "condition": "exists"}
-            ]
+            ],
+            "verticalCenterIfSingleLine": True
         },
 
         # Mana Cost
@@ -133,6 +138,26 @@ TEMPLATE_LOGIC = {
         "artist": {
             "action": "populate_text", 
             "apiField": "artist",
+            "show": {"apiField": "artist", "condition": "exists"}
+        },
+
+        # Collector and Set info (Legal footer)
+        "collector": {
+            "action": "populate_text", 
+            "apiField": "collector_number",
+            "show": {"apiField": "collector_number", "condition": "exists"}
+        },
+        "set legal": {
+            "action": "populate_text", 
+            "apiField": "set",
+            "show": {"apiField": "set", "condition": "exists"}
+        },
+        "set": {
+            "action": "populate_text", 
+            "apiField": "set",
+            "show": {"apiField": "set", "condition": "exists"}
+        },
+        "legal": {
             "show": {"apiField": "artist", "condition": "exists"}
         },
 
@@ -255,6 +280,8 @@ def resolve_layer_logic(layer_name, template_name="default"):
             }
             if "layoutLink" in d:
                 res["layoutLink"] = d["layoutLink"]
+            if "verticalCenterIfSingleLine" in d:
+                res["verticalCenterIfSingleLine"] = d["verticalCenterIfSingleLine"]
             results.append(res)
         return results
     else:
@@ -264,4 +291,6 @@ def resolve_layer_logic(layer_name, template_name="default"):
         }
         if "layoutLink" in logic_def:
             res["layoutLink"] = logic_def["layoutLink"]
+        if "verticalCenterIfSingleLine" in logic_def:
+            res["verticalCenterIfSingleLine"] = logic_def["verticalCenterIfSingleLine"]
         return [res]

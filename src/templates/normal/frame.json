@@ -259,7 +259,7 @@
             "y": 58.58,
             "width": 52.54,
             "height": 34.19,
-            "font": "Arial",
+            "font": "PlantinMTProRg",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
@@ -291,7 +291,7 @@
             "y": 58.58,
             "width": 52.54,
             "height": 34.19,
-            "font": "Arial",
+            "font": "PlantinMTProIt",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
@@ -327,7 +327,7 @@
             "y": 58.58,
             "width": 52.54,
             "height": 34.19,
-            "font": "Arial",
+            "font": "PlantinMTProRg",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
@@ -360,7 +360,7 @@
             "y": 58.58,
             "width": 52.54,
             "height": 34.19,
-            "font": "Arial",
+            "font": "PlantinMTProIt",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
@@ -397,7 +397,7 @@
             "y": 53.63,
             "width": 27.22,
             "height": 3.06,
-            "font": "Arial",
+            "font": "Beleren",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
@@ -418,14 +418,15 @@
                     "condition": "exists",
                     "action": "show"
                 }
-            ]
+            ],
+            "verticalCenterIfSingleLine": true
         },
         "typeline_text_and_icons": {
             "x": 8.14,
             "y": 53.63,
             "width": 27.91,
             "height": 3.06,
-            "font": "Arial",
+            "font": "Beleren",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
@@ -447,14 +448,15 @@
                     "invert": true,
                     "action": "show"
                 }
-            ]
+            ],
+            "verticalCenterIfSingleLine": true
         },
         "power_toughness_text_and_icons": {
             "x": 54.86,
             "y": 82.33,
             "width": 5.55,
             "height": 3.69,
-            "font": "Arial",
+            "font": "Beleren",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
@@ -478,17 +480,18 @@
                     ],
                     "action": "show"
                 }
-            ]
+            ],
+            "verticalCenterIfSingleLine": true
         },
         "mana_cost_text_and_icons": {
             "x": 43.16,
             "y": 7.52,
             "width": 18.4,
             "height": 4.12,
-            "font": "Arial",
+            "font": "PlantinMTProRg",
             "fontSize": 15,
             "fontColor": "#000000",
-            "alignment": "left",
+            "alignment": "right",
             "verticalAlign": "top",
             "shrinkToFit": false,
             "logic": [
@@ -508,7 +511,7 @@
             "y": 7.98,
             "width": 17.8,
             "height": 3.63,
-            "font": "Arial",
+            "font": "Beleren",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
@@ -535,50 +538,84 @@
                     "invert": true,
                     "action": "show"
                 }
-            ]
+            ],
+            "verticalCenterIfSingleLine": true
         },
         "bottom_legal_collector": {
             "x": 6.9,
             "y": 86.92,
             "width": 14.26,
             "height": 1.81,
-            "font": "Arial",
+            "font": "Beleren Small Caps",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
             "verticalAlign": "top",
-            "shrinkToFit": true
+            "shrinkToFit": true,
+            "logic": [
+                {
+                    "action": "populate_text",
+                    "apiField": "collector_number"
+                },
+                {
+                    "apiField": "collector_number",
+                    "condition": "exists",
+                    "action": "show"
+                }
+            ]
         },
         "top_legal_collector": {
             "x": 6.92,
             "y": 85.47,
             "width": 9.53,
             "height": 1.62,
-            "font": "Arial",
+            "font": "Beleren",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
             "verticalAlign": "top",
-            "shrinkToFit": true
+            "shrinkToFit": true,
+            "logic": [
+                {
+                    "action": "populate_text",
+                    "apiField": "collector_number"
+                },
+                {
+                    "apiField": "collector_number",
+                    "condition": "exists",
+                    "action": "show"
+                }
+            ]
         },
         "set_legal": {
             "x": 6.96,
             "y": 87.02,
             "width": 3.68,
             "height": 1.62,
-            "font": "Arial",
+            "font": "Beleren",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",
             "verticalAlign": "top",
-            "shrinkToFit": true
+            "shrinkToFit": true,
+            "logic": [
+                {
+                    "action": "populate_text",
+                    "apiField": "set"
+                },
+                {
+                    "apiField": "set",
+                    "condition": "exists",
+                    "action": "show"
+                }
+            ]
         },
         "artist_legal": {
             "x": 6.96,
             "y": 85.29,
             "width": 6.6,
             "height": 1.81,
-            "font": "Arial",
+            "font": "Beleren Small Caps",
             "fontSize": 12,
             "fontColor": "#000000",
             "alignment": "left",

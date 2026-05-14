@@ -14,7 +14,8 @@ DEFAULT_FIELD_CONFIGS = {
         },
         "mana_cost_text_and_icons": {
             "fontSize": 15,
-            "shrinkToFit": False
+            "shrinkToFit": False,
+            "alignment": "right"
         }
     },
     # Template-specific overrides can be defined here.

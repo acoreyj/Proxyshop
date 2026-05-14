@@ -12,6 +12,35 @@ def sanitize_id(name):
 from logic_bridge import resolve_layer_logic
 from defaults_bridge import get_layer_defaults
 
+def map_font_name(font_name, is_flavor=False):
+    if not font_name:
+        return font_name
+        
+    font_lower = font_name.lower().replace("-", "").replace(" ", "")
+    
+    if "plantin" in font_lower:
+        if "semi" in font_lower or "smbd" in font_lower:
+            return "PlantinMTProSemiBdIt"
+        elif "bold" in font_lower:
+            return "PlantinMTProBold"
+        elif "italic" in font_lower or "it" in font_lower:
+            return "PlantinMTProIt"
+        else:
+            return "PlantinMTProIt" if is_flavor else "PlantinMTProRg"
+    elif "belerensmallcaps" in font_lower or "smallcaps" in font_lower:
+        return "Beleren Small Caps"
+    elif "beleren" in font_lower:
+        return "Beleren"
+    elif "matrix" in font_lower:
+        return "Matrix"
+    elif "mana" in font_lower:
+        return "Mana"
+    elif "proxyglyph" in font_lower:
+        return "Proxyglyph"
+        
+    # Fallback default if not in the known list
+    return "Beleren"
+
 
 def generate_frame_json(metadata_path, output_path=None):
     if not os.path.exists(metadata_path):
@@ -53,7 +82,8 @@ def generate_frame_json(metadata_path, output_path=None):
         if layer['type'] == 'type':
             layer_id = sanitize_id(layer['name'] + "_" + layer['folder_path'] if layer['folder_path'] else layer['name'])
             
-            logic_fields = resolve_layer_logic(layer['name'], template_name=template_dir_name)
+            full_name = (layer['name'] + "_" + layer['folder_path']) if layer['folder_path'] else layer['name']
+            logic_fields = resolve_layer_logic(full_name, template_name=template_dir_name)
             
             if not logic_fields:
                 defaults = get_layer_defaults(layer_id, template_dir_name)
@@ -62,7 +92,8 @@ def generate_frame_json(metadata_path, output_path=None):
                     **defaults
                 }
                 if layer.get('font_name'):
-                    field_data['font'] = layer['font_name']
+                    is_flavor = "flavor" in layer_id.lower()
+                    field_data['font'] = map_font_name(layer['font_name'], is_flavor)
                 textFields[layer_id] = field_data
             else:
                 for lf in logic_fields:
@@ -75,9 +106,13 @@ def generate_frame_json(metadata_path, output_path=None):
                         **defaults
                     }
                     if layer.get('font_name'):
-                        field_data['font'] = layer['font_name']
+                        is_flavor = "flavor" in actual_layer_id.lower()
+                        field_data['font'] = map_font_name(layer['font_name'], is_flavor)
                     if lf.get("logic"):
                         field_data["logic"] = lf["logic"]
+                    
+                    if lf.get("verticalCenterIfSingleLine"):
+                        field_data["verticalCenterIfSingleLine"] = lf["verticalCenterIfSingleLine"]
                     
                     if lf.get("layoutLink"):
                         link = lf["layoutLink"].copy()
