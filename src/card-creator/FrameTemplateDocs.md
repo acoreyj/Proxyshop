@@ -103,6 +103,7 @@ Defines default placement, styling, and flow for text layers. Text layers are dy
 | `shrinkToFit` | boolean | If true, text scales down to fit the box. |
 | `singleLineAutoFit` | boolean | If true, fits text on a single line without wrapping. |
 | `verticalCenterIfSingleLine`| boolean | If true, vertically centers text if it only takes one line. |
+| `uppercase` | boolean | If true, forces all text content to uppercase. |
 | `paragraphSpacing` | number | Multiplier for paragraph spacing (defaults to auto/dynamic if undefined). |
 | `lineHeight` | number | Line spacing multiplier (default 1.2). |
 | `strokeColor`, `strokeWidth` | string, number | Optional text outline. |

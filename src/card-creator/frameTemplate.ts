@@ -100,6 +100,7 @@ export interface TextFieldConfig {
 	shrinkToFit?: boolean; // Auto-reduce font size if text overflows
 	singleLineAutoFit?: boolean; // Auto-reduce font size to fit on one line (no wrap)
 	verticalCenterIfSingleLine?: boolean; // Vertically center text if it fits on a single line
+	uppercase?: boolean; // Force all text to uppercase
 	maxLines?: number; // Optional line limit
 	lineHeight?: number; // Line spacing multiplier
 	strokeColor?: string; // Optional text outline color

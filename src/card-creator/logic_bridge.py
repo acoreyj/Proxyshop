@@ -124,7 +124,8 @@ TEMPLATE_LOGIC = {
         "mana cost": {
             "action": "populate_text", 
             "apiField": "mana_cost",
-            "show": {"apiField": "mana_cost", "condition": "exists"}
+            "show": {"apiField": "mana_cost", "condition": "exists"},
+            "verticalCenterIfSingleLine": True
         },
 
         # Flavor Text
@@ -150,12 +151,14 @@ TEMPLATE_LOGIC = {
         "set legal": {
             "action": "populate_text", 
             "apiField": "set",
-            "show": {"apiField": "set", "condition": "exists"}
+            "show": {"apiField": "set", "condition": "exists"},
+            "uppercase": True
         },
         "set": {
             "action": "populate_text", 
             "apiField": "set",
-            "show": {"apiField": "set", "condition": "exists"}
+            "show": {"apiField": "set", "condition": "exists"},
+            "uppercase": True
         },
         "legal": {
             "show": {"apiField": "artist", "condition": "exists"}
@@ -282,6 +285,8 @@ def resolve_layer_logic(layer_name, template_name="default"):
                 res["layoutLink"] = d["layoutLink"]
             if "verticalCenterIfSingleLine" in d:
                 res["verticalCenterIfSingleLine"] = d["verticalCenterIfSingleLine"]
+            if "uppercase" in d:
+                res["uppercase"] = d["uppercase"]
             results.append(res)
         return results
     else:
@@ -293,4 +298,6 @@ def resolve_layer_logic(layer_name, template_name="default"):
             res["layoutLink"] = logic_def["layoutLink"]
         if "verticalCenterIfSingleLine" in logic_def:
             res["verticalCenterIfSingleLine"] = logic_def["verticalCenterIfSingleLine"]
+        if "uppercase" in logic_def:
+            res["uppercase"] = logic_def["uppercase"]
         return [res]

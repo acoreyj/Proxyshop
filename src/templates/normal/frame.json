@@ -284,6 +284,27 @@
                     ],
                     "action": "show"
                 }
+            ],
+            "exclusionZones": [
+                {
+                    "x": 51.59,
+                    "y": 81.3,
+                    "width": 11.64,
+                    "height": 6.23,
+                    "conditions": {
+                        "scryfallField": {
+                            "field": "power",
+                            "exists": true
+                        }
+                    },
+                    "logic": [
+                        {
+                            "action": "show",
+                            "apiField": "power",
+                            "condition": "exists"
+                        }
+                    ]
+                }
             ]
         },
         "rules_text_creature_text_and_icons_flavor": {
@@ -320,7 +341,28 @@
             "layoutLink": {
                 "mode": "below",
                 "anchorFieldId": "rules_text_creature_text_and_icons_oracle"
-            }
+            },
+            "exclusionZones": [
+                {
+                    "x": 51.59,
+                    "y": 81.3,
+                    "width": 11.64,
+                    "height": 6.23,
+                    "conditions": {
+                        "scryfallField": {
+                            "field": "power",
+                            "exists": true
+                        }
+                    },
+                    "logic": [
+                        {
+                            "action": "show",
+                            "apiField": "power",
+                            "condition": "exists"
+                        }
+                    ]
+                }
+            ]
         },
         "rules_text_noncreature_text_and_icons_oracle": {
             "x": 8.22,
@@ -352,6 +394,27 @@
                     ],
                     "invert": true,
                     "action": "show"
+                }
+            ],
+            "exclusionZones": [
+                {
+                    "x": 51.59,
+                    "y": 81.3,
+                    "width": 11.64,
+                    "height": 6.23,
+                    "conditions": {
+                        "scryfallField": {
+                            "field": "power",
+                            "exists": true
+                        }
+                    },
+                    "logic": [
+                        {
+                            "action": "show",
+                            "apiField": "power",
+                            "condition": "exists"
+                        }
+                    ]
                 }
             ]
         },
@@ -390,7 +453,28 @@
             "layoutLink": {
                 "mode": "below",
                 "anchorFieldId": "rules_text_noncreature_text_and_icons_oracle"
-            }
+            },
+            "exclusionZones": [
+                {
+                    "x": 51.59,
+                    "y": 81.3,
+                    "width": 11.64,
+                    "height": 6.23,
+                    "conditions": {
+                        "scryfallField": {
+                            "field": "power",
+                            "exists": true
+                        }
+                    },
+                    "logic": [
+                        {
+                            "action": "show",
+                            "apiField": "power",
+                            "condition": "exists"
+                        }
+                    ]
+                }
+            ]
         },
         "typeline_shift_text_and_icons": {
             "x": 10.87,
@@ -459,7 +543,7 @@
             "font": "Beleren",
             "fontSize": 12,
             "fontColor": "#000000",
-            "alignment": "left",
+            "alignment": "center",
             "verticalAlign": "top",
             "shrinkToFit": true,
             "logic": [
@@ -488,7 +572,7 @@
             "y": 7.52,
             "width": 18.4,
             "height": 4.12,
-            "font": "PlantinMTProRg",
+            "font": "Mana",
             "fontSize": 15,
             "fontColor": "#000000",
             "alignment": "right",
@@ -504,7 +588,8 @@
                     "condition": "exists",
                     "action": "show"
                 }
-            ]
+            ],
+            "verticalCenterIfSingleLine": true
         },
         "card_name_text_and_icons": {
             "x": 8.16,
@@ -548,7 +633,7 @@
             "height": 1.81,
             "font": "Beleren Small Caps",
             "fontSize": 12,
-            "fontColor": "#000000",
+            "fontColor": "#ffffff",
             "alignment": "left",
             "verticalAlign": "top",
             "shrinkToFit": true,
@@ -571,7 +656,7 @@
             "height": 1.62,
             "font": "Beleren",
             "fontSize": 12,
-            "fontColor": "#000000",
+            "fontColor": "#ffffff",
             "alignment": "left",
             "verticalAlign": "top",
             "shrinkToFit": true,
@@ -594,7 +679,7 @@
             "height": 1.62,
             "font": "Beleren",
             "fontSize": 12,
-            "fontColor": "#000000",
+            "fontColor": "#ffffff",
             "alignment": "left",
             "verticalAlign": "top",
             "shrinkToFit": true,
@@ -608,7 +693,8 @@
                     "condition": "exists",
                     "action": "show"
                 }
-            ]
+            ],
+            "uppercase": true
         },
         "artist_legal": {
             "x": 6.96,
@@ -617,7 +703,7 @@
             "height": 1.81,
             "font": "Beleren Small Caps",
             "fontSize": 12,
-            "fontColor": "#000000",
+            "fontColor": "#ffffff",
             "alignment": "left",
             "verticalAlign": "top",
             "shrinkToFit": true,

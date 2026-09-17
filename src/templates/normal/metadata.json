@@ -2993,6 +2993,9 @@
             "height": 106
         },
         "text_content": "Words words words",
+        "font_size": 150.0,
+        "font_color": "#000000",
+        "font_alignment": "left",
         "font_name": "PlantinMTPro-Regular",
         "text_box": {
             "left": 389.0,
@@ -3020,6 +3023,9 @@
             "height": 106
         },
         "text_content": "Words words words",
+        "font_size": 150.0,
+        "font_color": "#000000",
+        "font_alignment": "left",
         "font_name": "PlantinMTPro-Regular",
         "text_box": {
             "left": 389.0,
@@ -3047,6 +3053,9 @@
             "height": 131
         },
         "text_content": "Supertype — Subtype",
+        "font_size": 131.78,
+        "font_color": "#000000",
+        "font_alignment": "left",
         "font_name": "BelerenProxy-Bold",
         "text_box": {
             "left": 514.2658193432974,
@@ -3074,6 +3083,9 @@
             "height": 131
         },
         "text_content": "Supertype — Subtype ",
+        "font_size": 131.78,
+        "font_color": "#000000",
+        "font_alignment": "left",
         "font_name": "BelerenProxy-Bold",
         "text_box": {
             "left": 385.2147244527865,
@@ -3101,6 +3113,9 @@
             "height": 126
         },
         "text_content": "0/0",
+        "font_size": 158.66,
+        "font_color": "#000000",
+        "font_alignment": "center",
         "font_name": "Beleren-Bold",
         "text_box": {
             "left": 2595.8619975523115,
@@ -3128,6 +3143,9 @@
             "height": 128
         },
         "text_content": "Mana Cost",
+        "font_size": 178.7,
+        "font_color": "#000000",
+        "font_alignment": "right",
         "font_name": "PlantinMTPro-Regular",
         "text_box": {
             "left": 2042.2614083439457,
@@ -3155,6 +3173,9 @@
             "height": 145
         },
         "text_content": "CARDNAME",
+        "font_size": 156.36,
+        "font_color": "#000000",
+        "font_alignment": "left",
         "font_name": "BelerenProxy-Bold",
         "text_box": {
             "left": 386.3202982159127,
@@ -3214,6 +3235,9 @@
             "height": 57
         },
         "text_content": "SET • EN aArtist",
+        "font_size": 68.33,
+        "font_color": "#ffffff",
+        "font_alignment": "left",
         "font_name": "BelerenSmallCaps-Bold",
         "text_box": {
             "left": 326.458594103066,
@@ -3241,6 +3265,9 @@
             "height": 64
         },
         "text_content": "001/999 M",
+        "font_size": 68.33,
+        "font_color": "#ffffff",
+        "font_alignment": "left",
         "font_name": "Gotham-Medium",
         "text_box": {
             "left": 327.4585941030662,
@@ -3268,6 +3295,9 @@
             "height": 48
         },
         "text_content": " • EN",
+        "font_size": 68.33,
+        "font_color": "#ffffff",
+        "font_alignment": "left",
         "font_name": "Gotham-Medium",
         "text_box": {
             "left": 329.4731926432121,
@@ -3295,6 +3325,9 @@
             "height": 57
         },
         "text_content": "aArtist",
+        "font_size": 83.33,
+        "font_color": "#ffffff",
+        "font_alignment": "left",
         "font_name": "BelerenSmallCaps-Bold",
         "text_box": {
             "left": 329.4731926432121,

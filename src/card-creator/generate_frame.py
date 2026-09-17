@@ -56,6 +56,8 @@ def generate_frame_json(metadata_path, output_path=None):
     max_right = max([layer.get('bbox', {}).get('right', 0) for layer in layers])
     scale = 69.0 / max_right if max_right > 0 else (69.0 / 3264.0)
 
+
+
     regions = {}
     textFields = {}
     imageSlots = {}
@@ -92,8 +94,17 @@ def generate_frame_json(metadata_path, output_path=None):
                     **defaults
                 }
                 if layer.get('font_name'):
-                    is_flavor = "flavor" in layer_id.lower()
-                    field_data['font'] = map_font_name(layer['font_name'], is_flavor)
+                    if "mana_cost" in layer_id.lower():
+                        field_data['font'] = "Mana"
+                    else:
+                        is_flavor = "flavor" in layer_id.lower()
+                        field_data['font'] = map_font_name(layer['font_name'], is_flavor)
+                if layer.get('font_color'):
+                    field_data['fontColor'] = layer['font_color']
+                if layer.get('font_alignment'):
+                    field_data['alignment'] = layer['font_alignment']
+
+                
                 textFields[layer_id] = field_data
             else:
                 for lf in logic_fields:
@@ -106,13 +117,23 @@ def generate_frame_json(metadata_path, output_path=None):
                         **defaults
                     }
                     if layer.get('font_name'):
-                        is_flavor = "flavor" in actual_layer_id.lower()
-                        field_data['font'] = map_font_name(layer['font_name'], is_flavor)
+                        if "mana_cost" in actual_layer_id.lower():
+                            field_data['font'] = "Mana"
+                        else:
+                            is_flavor = "flavor" in actual_layer_id.lower()
+                            field_data['font'] = map_font_name(layer['font_name'], is_flavor)
+                    if layer.get('font_color'):
+                        field_data['fontColor'] = layer['font_color']
+                    if layer.get('font_alignment'):
+                        field_data['alignment'] = layer['font_alignment']
                     if lf.get("logic"):
                         field_data["logic"] = lf["logic"]
                     
                     if lf.get("verticalCenterIfSingleLine"):
                         field_data["verticalCenterIfSingleLine"] = lf["verticalCenterIfSingleLine"]
+                    
+                    if lf.get("uppercase"):
+                        field_data["uppercase"] = lf["uppercase"]
                     
                     if lf.get("layoutLink"):
                         link = lf["layoutLink"].copy()
@@ -121,6 +142,7 @@ def generate_frame_json(metadata_path, output_path=None):
                             # Resolve relative anchor IDs (suffixes) to full field IDs
                             link["anchorFieldId"] = f"{layer_id}_{sanitize_id(anchor)}"
                         field_data["layoutLink"] = link
+
 
                     textFields[actual_layer_id] = field_data
         elif 'image_path' in layer:
@@ -257,7 +279,7 @@ def generate_frame_json(metadata_path, output_path=None):
     with open(output_path, 'w', encoding='utf-8') as f:
         json.dump(frame_config, f, indent=4, ensure_ascii=False)
     
-    print(f"✅ Generated {output_path}")
+    print(f"[Success] Generated {output_path}")
     print(f"  - Regions: {len(regions)}")
     print(f"  - Text Fields: {len(textFields)}")
     print(f"  - Variants: {len(colorVariants)}")
